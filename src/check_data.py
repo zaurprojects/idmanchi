@@ -2,7 +2,7 @@ import pandas as pd
 
 
 def load_data(path):
-    return pd.read_csv(path)
+    return pd.read_csv(path, dtype={"phone": str})
 
 
 def report_missing(df):
@@ -27,4 +27,5 @@ def main():
     report_categories(df)
 
 
-main()
+if __name__ == "__main__":
+    main()
